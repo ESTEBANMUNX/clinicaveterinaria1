@@ -1,0 +1,7 @@
+# Vercel: no publicar notas internas, pruebas ni archivos de otros hostings
+PENDIENTES.md
+tests
+_config.yml
+_headers
+.claude
+.impeccable

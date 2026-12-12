@@ -1,0 +1,6 @@
+# GitHub Pages: no publicar notas internas ni pruebas
+exclude:
+  - PENDIENTES.md
+  - tests
+  - vercel.json
+  - .vercelignore
